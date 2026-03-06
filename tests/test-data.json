@@ -1,0 +1,11 @@
+{
+  "otp": "000000",
+  "payment": {
+    "currency": "CNY",
+    "amount": "1000",
+    "errorMsg": "Сумма должна быть не менее"
+  },
+  "endpoints": {
+    "paymentPage": "/?paymentCommonType=fiat&direction=SEND"
+  }
+}
